@@ -259,7 +259,7 @@ If you use this code in your research, please cite:
 }
 ```
 **Check our paper**
-'''
+```bibtex
 @misc{chowdhury2025med2dsegnetlightweight,
       title={Med-2D SegNet: A Light Weight Deep Neural Network for Medical 2D Image Segmentation}, 
       author={Md. Sanaullah Chowdhury and Salauddin Tapu and Noyon Kumar Sarkar and Ferdous Bin Ali and Lameya Sabrin},
@@ -269,7 +269,7 @@ If you use this code in your research, please cite:
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2504.14715}, 
 }
-'''
+```
 
 
 ## License
